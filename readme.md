@@ -152,6 +152,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [Farrago](https://rogueamoeba.com/farrago/) - Robust, rapid-fire soundboards. ![Dollar][mon]
 - [Kid3](https://kid3.kde.org/) - Audio Tagger. ![Open Source][oss]
 - [Krisp](https://krisp.ai/) - Sound Clear in Online Meetings. ![Dollar][mon]
+- [Kviskr](https://kviskr.no) - Speech-to-text menu bar app powered by whisper.cpp and CoreML. ![Free][free]
 - [Loopback](https://rogueamoeba.com/loopback/) - Cable-free audio routing for Mac. ![Dollar][mon]
 - [Metadatics](http://www.markvapps.com/metadatics) - Audio metadata editor. ![Dollar][mon]
 - [Museeks](https://museeks.io/) - A simple, clean and cross-platform music player. ![Open Source][oss]
